@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>MDA Historia 1 Basico</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+  <div class="app">
+    <div class="top">
+      <button class="pill snd" id="snd">Sonido</button>
+      <div class="track"><div class="fill" id="bar"></div></div>
+      <div class="pill streak">Racha: <span id="stk">0</span></div>
+      <div class="pill timer"><span id="tim">00:00</span></div>
+    </div>
+
+    <div class="scr" id="s-start">
+      <div class="hero">
+        <div class="bubble" id="bub">Hola! Soy Oli. Listo para Historia y Geografia?</div>
+        <div class="owl" id="m1">Oli</div>
+      </div>
+      <h1>Aventura en Chile y el Mundo</h1>
+      <p class="sub">Ensayo MDA 1 Basico - Historia y Ciencias Sociales</p>
+      <div class="modes">
+        <button class="mcard on" data-m="all"><b>Mision Completa (25 preguntas)</b><small>20 preguntas MDA + 5 extras</small></button>
+        <button class="mcard" data-m="exam"><b>Solo Prueba MDA (20 preguntas)</b><small>Ensayo oficial completo</small></button>
+      </div>
+      <button class="btn" id="go">EMPEZAR LECCION</button>
+    </div>
+
+    <div class="scr hide" id="s-quiz">
+      <div>
+        <div class="meta">
+          <span class="chip" id="tag">MDA #1</span>
+          <span class="stats">OK: <b id="cok">0</b> | X: <b id="cbad">0</b> | <span id="pos">1/25</span></span>
+        </div>
+        <div class="qrow">
+          <div class="mbadge" id="m2">Oli</div>
+          <div class="qbox" id="qt"></div>
+        </div>
+        <div class="vis" id="vis"></div>
+      </div>
+      <div class="opts" id="opts"></div>
+    </div>
+
+    <div class="drawer" id="drw">
+      <div class="din">
+        <div class="dbadge" id="dico">OK</div>
+        <div><b id="dtit"></b><div id="dtip"></div></div>
+      </div>
+    </div>
+
+    <div class="scr hide" id="s-end">
+      <div class="hero">
+        <div class="owl">META</div>
+        <h1 id="etit">Leccion Completada!</h1>
+        <div id="strs" class="stars">***</div>
+      </div>
+      <div class="sgrid">
+        <div class="scard c-ok"><small>BUENAS</small><div id="fok">0</div></div>
+        <div class="scard c-bad"><small>FALLIDAS</small><div id="fbad">0</div></div>
+        <div class="scard c-tim"><small>TIEMPO</small><div id="ftim">00:00</div></div>
+      </div>
+      <div id="ffrac" class="ratio"></div>
+      <button class="btn" id="re">PRACTICAR OTRA VEZ</button>
+    </div>
+  </div>
+  <script src="juego.js"></script>
+</body>
+</html>
