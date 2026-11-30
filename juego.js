@@ -23,7 +23,10 @@ const RAW = new Array(
   "extra|EXTRA #2 - Seguridad|A que institucion acudimos si alguien se pierde en la calle o ocurre un robo?||Carabineros resguarda la seguridad.|Carabineros de Chile.*|Correo.|Biblioteca.",
   "extra|EXTRA #3 - Tradiciones|Cual es el baile nacional de Chile que se baila con panuelo en Fiestas Patrias?||La cueca es nuestro baile nacional.|La cueca.*|El tango.|La salsa.",
   "extra|EXTRA #4 - Capital|Cual es la ciudad capital de Chile?||Santiago es la capital de Chile.|Santiago.*|Lima.|Buenos Aires.",
-  "extra|EXTRA #5 - Paisaje|Cual de estos elementos del paisaje fue construido por las personas (cultural)?||Un puente es construido por personas.|Un puente.*|Un rio.|Un cerro."
+  "extra|EXTRA #5 - Paisaje|Cual de estos elementos del paisaje fue construido por las personas (cultural)?||Un puente es construido por personas.|Un puente.*|Un rio.|Un cerro.",
+  "extra|EXTRA #6 - Comidas tipicas|Se amasa harina con agua, se rellena con pino de carne, cebolla, huevo duro y aceituna, se cierra doblando los bordes y se hornea. Que plato tipico es?|Masa rellena con pino de carne, huevo y aceituna horneada.|La empanada de pino lleva masa horneada rellena de pino.|Empanada de pino.*|Humitas.|Cazuela.",
+  "extra|EXTRA #7 - Comidas tipicas|Se hierve en una olla con agua un trozo de carne o pollo junto con papa, zapallo, choclo y arroz o fideos. Que plato tipico es?|Caldo caliente con presa de carne, papa, zapallo y choclo.|La cazuela es un caldo con presa de carne y verduras grandes.|Pastel de choclo.|Cazuela.*|Empanada de pino.",
+  "extra|EXTRA #8 - Comidas tipicas|En una fuente de greda se pone pino de carne y pollo abajo, se cubre encima con una pasta dulce de choclo molido y se dora al horno. Que plato tipico es?|Fuente de greda con pino abajo y pasta de choclo dorada arriba.|El pastel de choclo se hornea en fuente de greda con pasta de choclo encima.|Humitas.|Cazuela.|Pastel de choclo.*"  
 );
 
 const DB = RAW.map(row => {
